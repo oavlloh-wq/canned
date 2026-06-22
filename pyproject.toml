@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "canned"
+version = "0.1.0"
+description = "A deterministic, offline test double for the Anthropic Messages API — unit-test agent loops with no API key and no network."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Roland Nguyen", email = "rolandnguyenhqld@outlook.com" }]
+keywords = ["llm", "anthropic", "testing", "mock", "agents", "tool-use", "test-double", "fixtures"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing :: Mocking",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/oavlloh-wq/canned"
+Issues = "https://github.com/oavlloh-wq/canned/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["canned"]
